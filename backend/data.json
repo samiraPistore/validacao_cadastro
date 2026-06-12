@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": "d8e170cb-a920-4dec-bedd-2d4611c3e494",
+      "nome": "jj",
+      "email": "dev@flutter.io",
+      "senha": "$2b$10$aZAql7X93uLwl5CX8BbSu.iNPrEhx4/rsNJq8EIYujovRG9RdyAqO"
+    },
+    {
+      "id": "d843fc19-6470-4e23-bc4f-d6a3d29acafb",
+      "nome": "gg",
+      "email": "dev@flutter.io",
+      "senha": "$2b$10$ABdsbbP.BMvQer6F0St86.9Mik0pMtagsO5iiV2GyRu6Q6YAFseKS"
+    },
+    
+    {
+      "id": "d38a9ae8-977c-43d7-877b-10159fdae77b",
+      "nome": "andre",
+      "email": "andre@gmail.com",
+      "senha": "$2b$10$8.ec8jPDKwhW322uGYNYfunIrMZAHofXZTxsJzG8IY5QmiF8LSP9S"
+    }
+  ]
+}
