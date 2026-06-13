@@ -2,7 +2,6 @@ import express from "express";
 import cors from "cors";
 import fs from "fs";
 import { randomUUID } from "crypto";
-// 1. ADICIONADO OS IMPORTS QUE FALTAVAM
 import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
 
